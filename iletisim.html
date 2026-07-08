@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İletişim | Elegans Tel Çit</title>
+  <meta name="description" content="Elegans Tel Çit ile iletişime geçin. İstanbul Sultanbeyli merkezli panel çit, çim çit ve tel örgü sistemlerinde keşif ve montaj. Telefon veya WhatsApp'tan hızlı teklif alın.">
+  <link rel="canonical" href="https://www.eleganscit.com.tr/iletisim">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="alternate icon" href="images/logo.png">
+  <link rel="apple-touch-icon" href="images/logo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar__left">
+        <a href="tel:+905396842525" class="topbar__item">📞 0539 684 25 25</a>
+        <a href="mailto:eleganstelcit@gmail.com" class="topbar__item topbar__hide">✉️ eleganstelcit@gmail.com</a>
+      </div>
+      <div class="topbar__right topbar__hide">İstanbul geneli keşif ve montaj hizmeti</div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="site-logo" aria-label="Elegans Tel Çit ana sayfa"><img src="images/logo.png" alt="Elegans Tel Çit Logo"></a>
+      <nav class="nav" id="nav" aria-label="Ana menü">
+        <a href="index.html">Anasayfa</a>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a href="urunler.html">Ürünler</a>
+        <a href="hizmetler.html">Hizmetler</a>
+        <a href="hizmet-bolgeleri.html">Hizmet Bölgeleri</a>
+        <a href="galeri.html">Galeri</a>
+        <a href="blog.html">Blog</a>
+        <a href="iletisim.html" class="active">İletişim</a>
+      </nav>
+      <div class="header__cta">
+        <a href="tel:+905396842525" class="btn btn--ghost btn--sm header-call">📞 Hemen Ara</a>
+        <a href="iletisim.html" class="btn btn--primary btn--sm">Teklif Al</a>
+        <button class="hamburger" id="hamburger" aria-label="Menüyü aç/kapat" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <section class="page-head">
+    <div class="container">
+      <h1>İletişim</h1>
+      <p>Keşif, fiyat ve montaj için bize ulaşın. Size en kısa sürede dönüş yapalım.</p>
+      <div class="breadcrumb"><a href="index.html">Anasayfa</a> / <span>İletişim</span></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid--4" style="margin-bottom:48px;">
+        <a href="tel:+905396842525" class="contact-card">
+          <div class="icon">📞</div>
+          <div><h3>Telefon</h3><p>0539 684 25 25</p></div>
+        </a>
+        <a href="https://wa.me/905396842525?text=Merhaba,%20Elegans%20Tel%20%C3%87it%20ile%20ileti%C5%9Fime%20ge%C3%A7mek%20istiyorum.%20Tel%20ve%20%C3%A7it%20sistemleri%20i%C3%A7in%20teklif%20alabilir%20miyim?" class="contact-card" target="_blank" rel="noopener">
+          <div class="icon">💬</div>
+          <div><h3>WhatsApp</h3><p>Hızlı teklif için yazın</p></div>
+        </a>
+        <a href="mailto:eleganstelcit@gmail.com" class="contact-card">
+          <div class="icon">✉️</div>
+          <div><h3>E-posta</h3><p>eleganstelcit@gmail.com</p></div>
+        </a>
+        <div class="contact-card">
+          <div class="icon">🕐</div>
+          <div><h3>Çalışma Saatleri</h3><p>Hafta içi 08:30 - 19:00<br>Cumartesi 09:00 - 16:00</p></div>
+        </div>
+      </div>
+
+      <div class="split">
+        <!-- Form -->
+        <div>
+          <h2 style="margin-bottom:8px;">Teklif Formu</h2>
+          <p style="color:var(--c-muted);margin-bottom:24px;">Bilgilerinizi bırakın, size dönelim. Tüm zorunlu alanları doldurmanız yeterli.</p>
+
+          <div class="form-success" id="formSuccess">✅ Talebiniz alınmıştır. En kısa sürede sizinle iletişime geçeceğiz.</div>
+
+          <form id="iletisim-form" class="form-grid" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="ad">Ad Soyad *</label>
+                <input type="text" id="ad" name="ad" placeholder="Adınız ve soyadınız" data-required>
+                <span class="form-error">Lütfen ad soyad girin.</span>
+              </div>
+              <div class="form-group">
+                <label for="tel">Telefon *</label>
+                <input type="tel" id="tel" name="tel" placeholder="05XX XXX XX XX" data-required>
+                <span class="form-error">Geçerli bir telefon numarası girin.</span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="hizmet">Hizmet Türü *</label>
+                <select id="hizmet" name="hizmet" data-required>
+                  <option value="">Seçiniz</option>
+                  <option>Panel Çit</option>
+                  <option>Çim Çit</option>
+                  <option>Jiletli Tel</option>
+                  <option>Dikenli Tel</option>
+                  <option>Tel Örgü</option>
+                  <option>Bahçe Kapısı / Sürgülü Kapı</option>
+                  <option>Spor Sahası Çiti</option>
+                  <option>Diğer / Emin Değilim</option>
+                </select>
+                <span class="form-error">Lütfen hizmet türü seçin.</span>
+              </div>
+              <div class="form-group">
+                <label for="ilce">İlçe *</label>
+                <input type="text" id="ilce" name="ilce" placeholder="Örn. Ataşehir" data-required>
+                <span class="form-error">Lütfen ilçe girin.</span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="mesaj">Mesajınız</label>
+              <textarea id="mesaj" name="mesaj" placeholder="Yaklaşık metraj, zemin durumu ve eklemek istedikleriniz..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--block">Teklif Talebi Gönder</button>
+            <p style="font-size:0.8rem;color:var(--c-muted);text-align:center;">Form bilgileriniz yalnızca size dönüş yapmak için kullanılır.</p>
+          </form>
+        </div>
+
+        <!-- WhatsApp hızlı teklif + harita -->
+        <aside>
+          <div class="sidebar-card" style="margin-bottom:24px;">
+            <h3>💬 WhatsApp ile Hızlı Teklif</h3>
+            <p>Form doldurmak istemiyorsanız, doğrudan WhatsApp'tan ölçü ve konumunuzu iletin; aynı gün dönelim.</p>
+            <a href="https://wa.me/905396842525?text=Merhaba,%20Elegans%20Tel%20%C3%87it%20ile%20ileti%C5%9Fime%20ge%C3%A7mek%20istiyorum.%20Tel%20ve%20%C3%A7it%20sistemleri%20i%C3%A7in%20teklif%20alabilir%20miyim?" class="btn btn--wa btn--block" target="_blank" rel="noopener">WhatsApp'tan Yaz</a>
+            <a href="tel:+905396842525" class="btn btn--primary btn--block">📞 Hemen Ara</a>
+          </div>
+          <div class="map-placeholder">
+            🗺️ Google Haritalar Alanı<br>
+            <span style="font-size:0.8rem;font-weight:400;">(Buraya firmanın Google Maps embed kodu eklenecektir)</span>
+          </div>
+          <div class="contact-card" style="margin-top:16px;">
+            <div class="icon">📍</div>
+            <div><h3>Adres</h3><p>Fatih Mahallesi Petrol Yolu Caddesi No:25 Sultanbeyli / İstanbul</p></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__about">
+          <img src="images/logo.png" alt="Elegans Tel Çit Logo" class="footer-logo">
+          <p>Elegans Tel Çit olarak İstanbul genelinde panel çit, çim çit, tel örgü, jiletli tel ve bahçe çiti sistemlerinde keşif, satış ve montaj hizmeti sunuyoruz.</p>
+          <a href="https://wa.me/905396842525?text=Merhaba,%20Elegans%20Tel%20%C3%87it%20ile%20ileti%C5%9Fime%20ge%C3%A7mek%20istiyorum.%20Tel%20ve%20%C3%A7it%20sistemleri%20i%C3%A7in%20teklif%20alabilir%20miyim?" class="btn btn--wa btn--sm" target="_blank" rel="noopener">💬 WhatsApp Teklif</a>
+        </div>
+        <div>
+          <h4>Ürünler</h4>
+          <a href="panel-cit.html">Panel Çit</a><br><a href="cim-cit.html">Çim Çit</a><br><a href="jiletli-tel.html">Jiletli Tel</a><br><a href="dikenli-tel.html">Dikenli Tel</a><br><a href="tel-orgu.html">Tel Örgü</a><br><a href="bahce-kapisi.html">Bahçe Kapısı</a><br><a href="spor-sahasi-citi.html">Spor Sahası Çiti</a>
+        </div>
+        <div>
+          <h4>Kurumsal</h4>
+          <a href="hakkimizda.html">Hakkımızda</a><br><a href="hizmetler.html">Hizmetler</a><br><a href="hizmet-bolgeleri.html">Hizmet Bölgeleri</a><br><a href="galeri.html">Galeri</a><br><a href="blog.html">Blog</a><br><a href="iletisim.html">İletişim</a>
+        </div>
+        <div>
+          <h4>İletişim</h4>
+          <ul class="footer__contact">
+            <li>📞 <a href="tel:+905396842525">0539 684 25 25</a></li>
+            <li>✉️ <a href="mailto:eleganstelcit@gmail.com">eleganstelcit@gmail.com</a></li>
+            <li>📍 Fatih Mahallesi Petrol Yolu Caddesi No:25 Sultanbeyli / İstanbul</li>
+            <li>🕐 Hafta içi 08:30 - 19:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">© <span id="yil">2026</span> Elegans Tel Çit — Tel &amp; Çit Sistemleri. Tüm hakları saklıdır. | <a href="iletisim.html">Teklif Al</a></div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/905396842525?text=Merhaba,%20Elegans%20Tel%20%C3%87it%20ile%20ileti%C5%9Fime%20ge%C3%A7mek%20istiyorum.%20Tel%20ve%20%C3%A7it%20sistemleri%20i%C3%A7in%20teklif%20alabilir%20miyim?" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp'tan yazın">💬</a>
+  <nav class="mobile-bar" aria-label="Hızlı iletişim">
+    <a href="tel:+905396842525"><span class="icon">📞</span>Ara</a>
+    <a href="https://wa.me/905396842525?text=Merhaba,%20Elegans%20Tel%20%C3%87it%20ile%20ileti%C5%9Fime%20ge%C3%A7mek%20istiyorum.%20Tel%20ve%20%C3%A7it%20sistemleri%20i%C3%A7in%20teklif%20alabilir%20miyim?" class="wa" target="_blank" rel="noopener"><span class="icon">💬</span>WhatsApp</a>
+    <a href="iletisim.html" class="teklif"><span class="icon">📝</span>Teklif Al</a>
+  </nav>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
